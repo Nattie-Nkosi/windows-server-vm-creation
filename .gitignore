@@ -1,0 +1,15 @@
+# Word lock/temp files
+~$*.docx
+~$*.doc
+
+# Unpacked docx internals
+unpacked_final/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor directories
+.vscode/
+.idea/
